@@ -1,1 +1,9 @@
-{"version":"1.0.0","changelog":["First release: sprint tackle with synced animation, miss chance, cooldown and optional job lock"]}
+{
+  "version": "1.0.1",
+  "critical": false,
+  "changelog": [
+    "1.0.1: Indbygget opdateringstjek: serverkonsollen og admins får besked, når en ny version er ude",
+    "First release: sprint tackle with synced animation, miss chance, cooldown and optional job lock"
+  ],
+  "download": "https://komadev.dk"
+}
